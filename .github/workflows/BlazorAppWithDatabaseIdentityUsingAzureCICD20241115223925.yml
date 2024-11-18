@@ -43,7 +43,7 @@ jobs:
     - name: Azure Login
       uses: azure/login@v2
       with:
-        creds: '{"clientId":"b6fdca2c-fd77-4741-a84e-8f4f8f4c66af","clientSecret":"73H8Q~FY-gcG7RFDlDBZCLPSVelzTz3qXxOBMa-b","subscriptionId":"e3b7a221-2c20-43b2-a2ad-8118d59bca7c","tenantId":"1ab5fb2c-cd0e-472b-907e-c44e771846ca"}'
+        creds: '{"clientId":"${{ secrets.clientId }}","clientSecret":"${{ secrets.clientSecret }}","subscriptionId":"${{ secrets.subscriptionId }}","tenantId":"${{ secrets.tenantId }}"}'
     - name: Deploy to Azure WebApp
       uses: azure/webapps-deploy@v2
       with:
